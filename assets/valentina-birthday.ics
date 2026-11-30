@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Valentina After Dark//Birthday 35//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:valentina-chapter35-20261230@after-dark.local
+DTSTAMP:20261129T080000Z
+DTSTART:20261230T134000Z
+DTEND:20261230T180000Z
+SUMMARY:Валентина — AFTER DARK · CHAPTER 35
+LOCATION:Personal Club\, Пермь\, ул. Сибирская\, 46 / ул.
+  Швецова\, 26
+DESCRIPTION:Сбор гостей — 18:40. Начало — 19:00. Око
+ нчание — 23:00. Время Перми.\nДресс-код: веч
+ ерние и коктейльные платья\, смокинги ил
+ и костюмы. Захватите сменную обувь.\nВале
+ нтина: +79120694255
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Завтра — AFTER DARK · CHAPTER 35
+END:VALARM
+END:VEVENT
+END:VCALENDAR

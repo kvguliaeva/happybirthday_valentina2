@@ -1,0 +1,229 @@
+/* Palette and ornaments for the original birthday template. */
+@font-face{font-family:SMAltFont;src:url('assets/fonts/rozoviichulok_regular.ttf') format('truetype');font-display:swap}
+:root,body.sm-color1{
+ --section-bg-clr-1:#0b090a;--section-bg-clr-2:#5c111d;
+ --text-clr-1:#f0e4d7;--text-clr-2:#f0e4d7;--text-clr-3:#c5a27f;
+ --btn-bg:#861b2b;--btn-clr:#f0e4d7;--btn-hover-bg:#a32b3b;--btn-hover-clr:#fff5e9;
+ --icons-fill-clr:#c5a27f;--text-line-height:1.6;--text-font-size:20px;
+ --cream:#f0e4d7;--muted:#d2b9ba;--gold:#c5a27f;--wine:#861b2b;--line:rgba(197,162,127,.4);
+ --serif:SMHeadersFont,Georgia,serif;--sans:SMTextsFont,Arial,sans-serif;
+}
+body{background:#0b090a;color:var(--text-clr-1)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+[hidden]{display:none!important}
+.sm-btn{border:1px solid rgba(197,162,127,.5);transition:background-color .25s,color .25s}
+.sm-main__name{color:var(--cream)}
+.shadow-top{box-shadow:0 20px 60px 15px #0b090a}
+.shadow-bottom{box-shadow:0 20px 90px 55px #0b090a}
+.sm-main__image .shadow-top{height:35px;top:0;background:linear-gradient(#0b090a,transparent);box-shadow:none}
+.sm-calendar__box{border-color:var(--gold)}
+.sm-number-active:before{background:none;border:1px solid var(--gold);border-radius:50%;box-shadow:0 0 20px rgba(191,120,139,.2)}
+.sm-datetime .sm-text p{margin:0}
+.sm-datetime .sm-text p+p{margin-top:16px}
+.sm-datetime-subtitle{position:relative;inset:auto;width:auto;max-width:350px;margin:34px auto 25px;font-size:28px;line-height:1.4;transform:rotate(-6deg)!important}
+.valentina-night-text{max-width:800px;margin:30px auto 0;font-size:18px;line-height:1.7}
+.valentina-night-text p+p{margin-top:18px}
+.valentina-night-title{font-family:var(--title-font-family);font-size:36px;color:var(--gold)}
+.sm-timing svg path{fill:var(--gold)}
+.sm-timing__item__time{color:var(--gold)}
+.sm-wishes__content-slider{border-color:var(--gold)}
+.sm-arrow{display:block;border:0;background:none;padding:0;color:var(--gold)}
+.sm-arrow:before,.sm-wishes .sm-arrow:before{background:none;border-top:1px solid currentColor;position:relative;top:50%;height:0;width:38px;overflow:visible}
+.sm-arrow:after{content:'';display:block;width:9px;height:9px;border-left:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);position:relative;top:4px;left:1px}
+.sm-arrow.sm-arrow-next{transform:scale(-1)}
+.sm-footer .sm-title{text-align:center}
+.valentina-footer-love{display:inline-block;font-size:36px;line-height:1.4;color:var(--gold);margin-top:25px}
+.valentina-callas{pointer-events:none;position:absolute;z-index:3;transform-origin:50% 100%;animation:valentina-sway 9s ease-in-out infinite alternate}
+.valentina-photo-placeholder{display:flex;align-items:center;justify-content:center;position:relative;background:#21131a;border:1px solid rgba(197,162,127,.17);color:#b79589;text-align:center;overflow:hidden}
+.valentina-photo-placeholder:before{content:'';position:absolute;inset:14px;border:1px solid rgba(197,162,127,.12);pointer-events:none}
+.valentina-photo-placeholder>span{font-family:var(--text-font-family);font-size:14px;font-weight:300;line-height:1.8;letter-spacing:.08em}
+.valentina-photo-main{width:408px;height:535px}
+.sm-main .sm-img-container>img.valentina-photo-main{display:block;width:460px;height:auto;aspect-ratio:408/535;object-fit:cover;object-position:center}
+.sm-main .sm-img-container{margin-left:auto;margin-right:auto}
+.valentina-photo-secondary{width:388px;height:450px}
+.valentina-photo-footer{width:358px;height:478px}
+/* The calendar keeps its original position; candle photography sits in its margin. */
+.sm-datetime>.sm-container{padding-bottom:126px}
+.valentina-candle-art{position:absolute;left:calc(50% - 80px);bottom:0;width:160px;pointer-events:none;isolation:isolate}
+.valentina-candle-art:before{content:'';position:absolute;inset:0 -18% 30%;z-index:-1;background:radial-gradient(ellipse,rgba(237,164,84,.14),transparent 68%);animation:valentina-candle-glow 4.6s ease-in-out infinite alternate}
+.valentina-candle-photo{width:100%;height:auto;animation:valentina-candle-light 4.6s ease-in-out infinite alternate;filter:drop-shadow(0 4px 9px rgba(0,0,0,.12))}
+/* Text and palette stay central; the glasses have their own reserved space. */
+.valentina-dress-layout{max-width:930px;margin:42px auto 0;display:grid;grid-template-columns:minmax(0,650px) 190px;gap:54px;align-items:center;justify-content:center}
+.sm-dress-code .valentina-dress-copy .sm-text{max-width:650px;font-size:18px;line-height:1.8;margin:0 auto}
+.sm-dress-code .valentina-dress-copy .sm-text+.sm-text{margin-top:20px}
+.valentina-palette{list-style:none;display:flex;justify-content:center;gap:30px;padding:0;margin:34px 0}
+.valentina-palette li{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:72px}
+.valentina-palette li>span{width:64px;height:64px;display:block;border:1px solid #c5a27f;border-radius:50%;background:var(--swatch);box-shadow:inset 0 0 16px rgba(0,0,0,.12)}
+.valentina-palette small{font:400 13px/1.5 var(--sans);letter-spacing:.025em;color:var(--muted)}
+.sm-dress-code .valentina-dress-copy .valentina-dress-note{font-size:16px;color:var(--muted)}
+.sm-dress-code .valentina-dress-copy .valentina-shoes{font-size:16px;color:var(--gold);margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.valentina-glass-art{position:relative;align-self:center;text-align:center;pointer-events:none}
+.valentina-glasses{width:190px;height:auto;max-width:100%;animation:valentina-glass-light 7s ease-in-out infinite alternate;transform-origin:50% 100%}
+.valentina-dress-signature{display:block;font:28px/1.3 SMAltFont,cursive;color:var(--gold);margin-top:16px;transform:rotate(-5deg)}
+/* Each countdown unit owns a column; digits are tabular and never overlap. */
+.sm-time{padding:36px 0 100px}
+.sm-time .sm-container{width:100%;max-width:720px}
+.sm-time .sm-title{width:auto;min-width:0;max-width:620px;margin:0 auto;font-size:44px;line-height:1.2;letter-spacing:.01em}
+.sm-time__box{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;width:100%;max-width:620px;margin:32px auto 0;padding:24px 0 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sm-time__item{width:auto;min-width:0;text-align:center;padding:0 12px}
+.sm-time__item+.sm-time__item{border-left:1px solid rgba(197,162,127,.23)}
+.sm-time__value{display:block;font:500 62px/1.15 var(--title-font-family);letter-spacing:.01em;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--cream)}
+.sm-time__item__title{font:300 14px/1.6 var(--sans);letter-spacing:.025em;margin-top:9px;color:var(--muted)}
+/* Flowers sit in the contact layout, fully visible instead of off-screen. */
+.sm-contact{padding:100px 0 70px}
+.valentina-contact-layout{display:grid;grid-template-columns:230px minmax(0,450px);gap:70px;align-items:center;justify-content:center;max-width:850px;margin:0 auto}
+.valentina-contact-flowers{position:relative;min-width:0;isolation:isolate;pointer-events:none}
+.valentina-contact-flowers:before{content:'';position:absolute;inset:5% -20%;z-index:-1;background:radial-gradient(ellipse,rgba(17,5,13,.28),transparent 70%)}
+.valentina-contact-flowers img.valentina-callas-contact{position:relative;inset:auto;display:block;width:230px;height:auto;opacity:1;filter:brightness(1.22) saturate(1.05) drop-shadow(0 12px 18px rgba(0,0,0,.14));transform-origin:50% 100%}
+.sm-contact .sm-title{font-size:58px;line-height:1.1;max-width:none;margin:0 auto}
+.sm-contact .sm-text{max-width:450px;font-size:18px;line-height:1.8;margin:24px auto 0;padding:22px 0;border-color:var(--line)}
+.sm-contact__info{font-size:48px;line-height:1.25;margin-top:24px}
+.valentina-contact-phone{display:block;font:300 20px/1.6 var(--sans);letter-spacing:.035em;margin-top:9px;color:var(--cream)}
+.sm-contact .sm-btn{margin-top:24px;display:flex;max-width:300px;margin-inline:auto;align-items:center;justify-content:center}
+@keyframes valentina-sway{from{rotate:-2deg}to{rotate:2deg}}
+@keyframes valentina-candle-light{0%,100%{filter:brightness(.98) drop-shadow(0 3px 8px rgba(221,161,91,.03))}40%{filter:brightness(1.065) drop-shadow(0 3px 11px rgba(221,161,91,.1))}65%{filter:brightness(1.01) drop-shadow(0 3px 9px rgba(221,161,91,.05))}}
+@keyframes valentina-candle-glow{from{opacity:.65}to{opacity:1}}
+@keyframes valentina-glass-light{from{translate:0 0;filter:brightness(1)}to{translate:0 -3px;filter:brightness(1.06)}}
+.template-rsvp{width:min(100%,620px);margin:42px auto 0;text-align:left}
+.template-rsvp .button{font-family:var(--text-font-family);display:flex;align-items:center;justify-content:center;min-height:54px;padding:14px 24px;background:var(--btn-bg);color:var(--btn-clr);border:1px solid var(--gold);font-size:16px;line-height:1.6;text-align:center;cursor:pointer}
+.template-rsvp .button:hover{background:var(--btn-hover-bg)}
+.template-rsvp .text-link{font-family:var(--text-font-family);display:inline-block;color:var(--gold);border-bottom:1px solid var(--gold);padding:5px 0;font-size:14px;line-height:1.5}
+[hidden]{display:none!important}
+.form-field label,fieldset legend{font-size:14px;font-weight:400;line-height:1.6;display:block;margin-bottom:12px;color:var(--cream)}
+.form-field label>span,fieldset legend>span{color:#bf7c8a}
+input:not([type=radio]):not([type=checkbox]){width:100%;background:transparent;color:var(--cream);border:0;border-bottom:1px solid rgba(193,161,124,.45);border-radius:0;min-height:48px;padding:10px 0;font-size:14px;line-height:1.8;transition:border-color .25s;caret-color:var(--gold)}
+input::placeholder{color:#917e7e;opacity:1;font-size:13px}
+input:not([type=radio]):not([type=checkbox]):focus{outline:none;border-color:var(--cream)}
+fieldset{border:0;padding:0;margin:32px 0 0;min-width:0}
+fieldset legend{padding:0;margin-bottom:15px}
+.choice{display:flex;align-items:center;gap:12px;font-size:13px;line-height:1.6;min-height:36px;cursor:pointer;color:#ccb6bd}
+.choice input{appearance:none;-webkit-appearance:none;width:17px;height:17px;flex:0 0 17px;background:transparent;border:1px solid #9c7a7e;cursor:pointer;display:grid;place-content:center;margin:0;transition:background .2s,border-color .2s}
+.choice input[type=radio]{border-radius:50%}
+.choice input[type=radio]::after{content:'';width:7px;height:7px;background:var(--cream);border-radius:50%;transform:scale(0);transition:transform .18s}
+.choice input[type=checkbox]::after{content:'';border:solid var(--cream);border-width:0 1.5px 1.5px 0;width:5px;height:9px;transform:translateY(-1px) rotate(45deg) scale(0)}
+.choice input:checked{background:#7b1c2a;border-color:#bd9a86}
+.choice input[type=radio]:checked::after{transform:scale(1)}
+.choice input[type=checkbox]:checked::after{transform:translateY(-1px) rotate(45deg) scale(1)}
+.choice:has(input:checked){color:var(--cream)}
+#rsvp-submit{width:100%;margin-top:35px}
+.form-note{font-size:10px;line-height:1.8;color:#b49ba6;margin-top:15px;max-width:460px}
+.form-status{font-size:13px;color:var(--gold);line-height:1.7}
+.noscript-note{font-size:14px;margin-top:20px}
+
+.template-rsvp .choice{font-size:16px;min-height:42px;gap:12px}
+.template-rsvp .form-field label,.template-rsvp fieldset legend{font-size:16px}
+.template-rsvp .form-note{font-size:12px;line-height:1.7}
+.template-rsvp input:not([type=radio]):not([type=checkbox]){font-size:16px}
+.template-rsvp input::placeholder{font-size:14px}
+.template-rsvp .form-status{font-size:14px}
+
+@media(max-width:900px){
+ .valentina-dress-layout{grid-template-columns:minmax(0,1fr) 155px;gap:32px}
+ .valentina-glasses{width:155px}
+ .valentina-contact-layout{grid-template-columns:190px minmax(0,1fr);gap:35px}
+ .valentina-contact-flowers img.valentina-callas-contact{width:190px}
+ .sm-contact .sm-text{font-size:16px}
+ .valentina-candle-art{left:calc(50% - 75px);bottom:0;width:150px}
+}
+@media(max-width:700px){
+ .valentina-dress-layout{grid-template-columns:1fr;gap:30px;max-width:580px}
+ .valentina-glass-art{justify-self:center;width:170px}
+ .valentina-glasses{width:170px}
+ .valentina-dress-signature{font-size:27px;margin-top:8px;white-space:nowrap}
+ .valentina-contact-layout{grid-template-columns:1fr;gap:22px;max-width:480px}
+ .valentina-contact-flowers{justify-self:center;width:160px}
+ .valentina-contact-flowers img.valentina-callas-contact{width:160px}
+ .sm-contact{padding:65px 0}
+ .sm-contact .sm-text{max-width:400px}
+}
+@media(max-width:500px){
+ :root,body.sm-color1{--text-font-size:16px;--text-line-height:1.65}
+ .sm-main__name{font-size:74px;max-width:100%;overflow-wrap:normal}
+ .sm-datetime-subtitle{position:relative;inset:auto;width:auto;max-width:290px;margin:30px auto 18px;font-size:25px;line-height:1.35}
+ .sm-datetime .sm-calendar__date.mobile{margin-top:16px}
+ .valentina-night-text{font-size:16px;margin-top:25px}
+ .valentina-night-title{font-size:30px}
+ .sm-footer .valentina-footer-love{font-size:30px}
+ .valentina-photo-main{width:269px;height:353px}
+ .valentina-photo-secondary{width:min(320px,calc(100vw - 32px));height:auto;aspect-ratio:320/372}
+ .valentina-photo-footer{width:min(358px,calc(100vw - 32px));height:auto;aspect-ratio:358/478}
+ .sm-datetime>.sm-container{padding-bottom:136px}
+ .valentina-candle-art{left:calc(50% - 75px);bottom:0;width:150px}
+ .valentina-dress-layout{margin-top:28px;gap:24px}
+ .sm-dress-code .valentina-dress-copy .sm-text{font-size:16px;max-width:100%}
+ .valentina-palette{gap:24px;margin:28px 0}
+ .valentina-palette li{min-width:66px}
+ .valentina-palette li>span{width:58px;height:58px}
+ .valentina-glass-art{width:150px;margin-top:0}
+ .valentina-glasses{width:150px}
+ .sm-time{padding:25px 0 65px}
+ .sm-time .sm-title{font-size:34px;max-width:330px;line-height:1.18}
+ .sm-time__box{margin-top:25px;padding:21px 0 18px}
+ .sm-time__item{padding:0 5px}
+ .sm-time__value{font-size:46px;letter-spacing:.01em;line-height:1.15}
+ .sm-time__item__title{font-size:12px;letter-spacing:0;margin-top:9px}
+ .valentina-contact-layout{gap:20px;max-width:358px}
+ .valentina-contact-flowers,.valentina-contact-flowers img.valentina-callas-contact{width:150px}
+ .sm-contact .sm-title{font-size:46px}
+ .sm-contact .sm-text{font-size:16px;max-width:330px;margin-top:20px;padding:18px 0}
+ .sm-contact__info{font-size:40px;margin-top:20px}
+ .valentina-contact-phone{font-size:18px;letter-spacing:.015em}
+ .sm-contact .sm-btn{margin-top:21px;min-height:50px}
+ .template-rsvp{margin-top:35px}
+ .template-rsvp .choice{font-size:14px}
+}
+@media(max-width:365px){
+ .sm-main__name{font-size:65px}
+ .sm-time .sm-title{font-size:30px;max-width:285px}
+ .sm-time__value{font-size:40px}
+ .sm-time__item__title{font-size:11px}
+ .valentina-palette{gap:20px}
+ .valentina-palette li{min-width:62px}
+ .valentina-contact-phone{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ *,*:before,*:after{animation:none!important;transition:none!important}
+ html.animating [data-jsscroll]{opacity:1!important}
+}
+
+/* Six dress-code colours from the supplied palette. */
+.valentina-palette{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;align-items:start}
+.valentina-palette li{min-width:0;gap:9px}
+.valentina-palette small{font:400 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;color:var(--cream)}
+.valentina-palette .valentina-color-name{width:auto;height:auto;background:none;border:0;border-radius:0;box-shadow:none;font:300 12px/1.45 var(--sans);color:var(--muted);text-align:center;min-height:35px;overflow-wrap:normal}
+.valentina-palette .valentina-swatch-gold{background:linear-gradient(110deg,#ad8025 0%,#d4af37 37%,#f0d18a 52%,#d4af37 72%,#bb8e2c 100%)}
+.sm-location__image{width:100%;max-width:460px;min-width:0}
+.sm-location .sm-img{width:100%;max-width:460px}
+.sm-location .sm-img>img.valentina-photo-secondary{display:block;width:100%;height:auto;aspect-ratio:1290/799;object-fit:cover;object-position:center}
+.sm-location .sm-container-flex{gap:clamp(35px,7vw,100px)}
+.sm-location .shadow-bottom{box-shadow:0 18px 45px 20px #0b090a}
+.sm-footer .sm-img>img.valentina-photo-footer{display:block;width:min(358px,calc(100vw - 32px));height:auto;aspect-ratio:1168/1752;object-fit:cover;object-position:center}
+@media(max-width:700px){.valentina-palette{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;max-width:360px;margin-inline:auto}.valentina-palette .valentina-color-name{min-height:18px}.valentina-palette li{gap:8px}}
+@media(max-width:500px){.sm-location .sm-container-flex{gap:32px}.sm-location__image{width:100%;max-width:358px}.valentina-palette li>span.valentina-swatch{width:60px;height:60px}.valentina-palette small{font-size:11px}.valentina-palette .valentina-color-name{font-size:11px;min-height:32px}}
+
+.rsvp-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.rsvp-success{text-align:center;border:1px solid rgba(201,184,159,.4);padding:35px 22px;line-height:1.8;color:var(--cream)}
+.rsvp-success-title{font-size:23px;color:var(--gold);margin-bottom:12px}
+.rsvp-success:focus{outline:1px solid var(--gold);outline-offset:6px}
+.template-rsvp .button:disabled{cursor:wait;opacity:.65}
+.form-status.is-error{color:#f3b8b8}
+
+/* The opening flowers sit at the colour transition, below the portrait. */
+.sm-main{padding-bottom:180px;overflow:visible}
+.valentina-hero-ornament>img.valentina-callas-main{display:block;width:140px;height:auto;left:max(18px,calc(50% - 440px));bottom:0;object-fit:contain;z-index:6}
+.valentina-location-signature{position:relative;z-index:3;margin:24px 0 0;font:400 30px/1.4 SMAltFont,cursive;color:var(--gold);text-align:center;white-space:nowrap}
+@media(max-width:700px){.valentina-hero-ornament>img.valentina-callas-main{width:120px;left:18px;bottom:0}}
+@media(max-width:500px){.sm-main{padding-bottom:180px}.sm-main .sm-img-container>img.valentina-photo-main{width:min(310px,calc(100vw - 32px))}.valentina-hero-ornament>img.valentina-callas-main{width:105px;left:12px;bottom:0}.valentina-location-signature{font-size:28px;margin-top:22px}}
+@media(max-width:365px){.valentina-hero-ornament>img.valentina-callas-main{width:95px;bottom:0}}
+
+.valentina-hero-ornament{position:absolute;left:0;right:0;bottom:0;height:260px;overflow:hidden;z-index:6;pointer-events:none}
+
+.valentina-hero-ornament>img.valentina-callas-main{animation:valentina-hero-sway 14s ease-in-out infinite;will-change:transform}
+@keyframes valentina-hero-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.sm-footer .valentina-finale-frame{isolation:isolate}
+.valentina-finale-frame::after{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(to bottom,var(--section-bg-clr-2) 0%,transparent 14%,transparent 80%,var(--section-bg-clr-2) 100%);box-shadow:inset 0 0 35px 14px var(--section-bg-clr-2)}
+
+.valentina-main-caption{position:relative;display:block;width:max-content;max-width:calc(100vw - 32px);margin:30px auto 0;text-align:center;white-space:nowrap;font:400 52px/1.35 SMAltFont,cursive;color:var(--gold)}
+@media(max-width:500px){.valentina-main-caption{margin-top:28px;font-size:40px}}
+@media(max-width:365px){.valentina-main-caption{font-size:35px}}
